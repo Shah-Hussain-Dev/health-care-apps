@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "YoloHealth Doctor",
+    "slug": "yoloHealth-doctor",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/images/yoloicon.png",
+    "scheme": "doctorapp",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/images/yoloicon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "icon": "./assets/images/yoloicon.png" 
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/yoloicon.png",
+        "backgroundColor": "#FFF"
+      
+      },
+      "package": "com.yolohealth.doctor"
+     
+    },
+    "web": {
+      "favicon": "./assets/images/yoloicon.png"
+    }
+  }
+}

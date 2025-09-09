@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "923208854223",
+    "project_id": "yolohealth-userapp",
+    "storage_bucket": "yolohealth-userapp.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:923208854223:android:e3d79561c0cb05a3ebe5ba",
+        "android_client_info": {
+          "package_name": "user.yolohealth.in"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCza-iVlyBnjYaTvbtVF7vebktsvvoUOZY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

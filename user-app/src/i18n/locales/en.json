@@ -1,0 +1,404 @@
+{
+  "auth": {
+    "welcome": "Welcome",
+    "login": "Login",
+    "loginText": "Please login to your account",
+    "email": "Email Address",
+    "password": "Password",
+    "submit": "Submit",
+    "logout": "Logout"
+  },
+  "common": {
+    "darkMode": "Dark Mode",
+    "see_all": "See All",
+    "change_language": "Change Language",
+    "app_version": "App Version",
+    "version": "Version",
+    "yolohealth": "YoloHealth",
+    "tagline": "Reimagining Digital Healthcare"
+  },
+  "health_score_card": {
+    "health_score": "Health Score",
+    "health_score_description": "This score indicates your overall health, derived from various health parameters.",
+    "improve_health_score": "Improve Your Health Score",
+    "view_details": "View Details",
+    "last_updated": "Last Updated",
+    "score": "Score",
+    "height": "Height",
+    "weight": "Weight",
+    "bmi": "BMI",
+    "age": "Age"
+  },
+  "navigation": {
+    "home": "Home",
+    "my_records": "My Records",
+    "family_members": "Family Members",
+    "settings": "Settings",
+    "darkMode": "Dark Mode",
+    "logout": "Logout",
+    "nearest_centers": "Nearest Centers",
+    "health_assessment": "Health Assessment",
+    "change_language": "Change Language",
+    "my_activities": "My Activities",
+    "my_reports": "My Reports",
+    "health_interests": "Health Interests",
+    "help_support": "Help & Support",
+    "about_us": "About YoloHealth",
+    "terms_conditions": "Terms & Conditions",
+    "privacy_policy": "Privacy Policy",
+    "contact_us": "Contact Us",
+    "reports": "Reports",
+    "upload_reports": "Upload Reports",
+    "faq":"FAQ",
+    "centers": "Centers",
+    "my_profile": "My Profile"
+  },
+  "profile": {
+    "my_profile": "My Profile",
+    "change_password": "Change Password",
+    "profile_picture": "Profile Picture",
+    "profile": "Profile",
+    "edit_profile": "Edit Profile",
+    "update_profile": "Update Profile",
+    "account": "Account",
+    "add_new_member": "Add New Member",
+    "update_new_member": "Update Member"
+  },
+  "health": {
+    "my_health": "My Health",
+    "health_report": "Health Report"
+  },
+  "bottom_tab": {
+    "home": "Home",
+    "my_health": "My Health",
+    "centers": "Centers",
+    "settings": "Settings",
+    "profile": "Profile",
+    "account": "Account"
+  },
+  "sections": {
+    "latest_records": "Latest Health Reports",
+    "latest_health_report": "Latest Health Reports",
+    "health_assessment": "Health Assessment",
+    "health_interests": "Health Interests",
+    "my_activities": "My Activities",
+    "lung_test": "Lung Test",
+    "nearest_centers": "Nearest Centers",
+    "atm_services": "Health ATM Services",
+    "health_insights": "Health Insights",
+    "smart_diet_plan": "Smart Diet Plan",
+    "add_diet_plan": "Add Diet Plan",
+    "test_your_lungs": "Test Your Lungs",
+    "lung_text": " Takes less than 2 minutes",
+    "lung_description": "Monitor your respiratory strength with a quick breath test.",
+    "start_test": "Start Lung Test",
+    "last_score": "Last Score",
+    "last_updated": "Last Updated"
+  },
+  "buttons": {
+    "add": "Add",
+    "update": "Update",
+    "cancel": "Cancel",
+    "submit": "Submit"
+  },
+  "forms": {
+    "add_member": {
+      "header_title": "Add Family Member",
+      "name": "Name",
+      "email": "Email Address",
+      "date_of_birth": "Date of Birth",
+      "dob": "dob",
+      "add_member": "Add Member",
+      "update_member": "Update Member",
+      "name_placeholder": "Enter Name",
+      "email_placeholder": "Enter Email",
+      "height": "Height (cm)",
+      "weight": "Weight (kg)",
+      "gender": "Gender",
+      "gender_placeholder": "Select gender",
+      "error_gender_required": "Gender is required",
+      "age_placeholder": "Enter Age",
+      "error_name_required": "Name is required",
+      "error_email_required": "Email is required",
+      "error_age_required": "Age is required",
+      "error_age_required2": "Age must be greater than 18",
+      "error_age_required3": "Age must be less than 100",
+      "error_invalid_email": "Invalid email format",
+      "error_height_required": "Height must be greater than 36cm",
+      "error_height_required2": "Height must be less than 272cm",
+      "error_weight_required": "Weight must be greater than 15kg",
+      "error_dob_required": "Date of Birth is required"
+    }
+  },
+  "not_found": {
+    "member_not_found": "You have not added any family member yet",
+    "location_text": "Please enable location permission in settings to use this feature.",
+    "open_setting": "Open Settings",
+    "no_records_found": "No Records Found",
+    "visits_center": "Please visit our nearest center.",
+    "nearby_centers": "Centers Near You"
+  },
+  "screens": {
+    "my_health": {
+      "header_title": "Health Insights",
+      "health_score": "Health Score",
+      "health_score_description": "This score indicates your overall health, derived from various health parameters.",
+      "improve_health_score": "Improve Your Health Score",
+      "health_insights": "Your Health Insights"
+    },
+    "upload_documents":{
+    "header_title": "Upload Reports"
+    },
+    "my_activities": {
+      "header_title": "My Activities"
+    },
+    "nearest_centers": {
+      "header_title": "Nearest Centers",
+      "description": "Find the nearest health centers for your needs."
+    },
+    "privacyPolicy": {
+      "header_title": "Privacy Policy",
+      "description":"This Privacy Policy is meant to help you understand what information we collect, why we collect it, and how you can update, manage, export, and delete your information.",
+      "title": "Your privacy is critically important to us. At YoloHealth, we have a few fundamental principles:",
+      "title2":"This privacy policy entails to following services:",
+      "title3": "Information We Collect",
+      "description2": " We only collect information about you if we have a reason to do so for example, to provide our Services, to communicate with you, or to make our Services better. We collect information in three ways: if and when you provide information to us, automatically through operating our Services, and from outside sources. Let’s go over the information that we collect.",
+      "title5":"Information You Provide to Us",
+      "description3":"It is probably no surprise that we collect information that you provide to us. The amount and type of information depends on the context and how we use the information. Here are some examples:",
+      "title6": "Information We Collect Automatically",
+      "description6": "We also collect some information automatically:",
+      "title7":"purposes for Using Information",
+      "description7": "We use information about you as mentioned above and for the purposes listed below:",
+      "title8":"How We Share Information",
+      "description8": "We do not sell our users private personal information. We share information about you in the limited circumstances spelled out below and with appropriate safeguards on your privacy:",
+      "ppData1": [
+        "We are thoughtful about the personal information we ask you to provide and the personal information that we collect about you through the operation of our services.",
+        "We store personal information for only as long as we have a reason to keep it.",
+        "We aim to make it as simple as possible for you to control what information on your website is shared publicly (or kept private), indexed by search engines, and permanently deleted.",
+        "We help protect you from overreaching government demands for your personal information.",
+        "We aim for full transparency on how we gather, use, and share your personal information."
+      ],
+      "ppData2": [
+        "Information provided on website.",
+        "User login and user centric services",
+        "Analyst login and services"
+      ],
+      "ppData3": [
+        {
+          "title": "Basic Account Information:",
+          "description": "We ask for basic information from you in order to set up your account."
+        },
+        {
+          "title": "Public Profile Information:",
+          "description": "If you have an account with us, we collect the information that you provide for your public profile."
+        },
+        {
+          "title": "Health History:",
+          "description": "If you store your health records on our platform, you provide your health, demographic and historical information relating to your health."
+        },
+        {
+          "title": "Transaction and Billing Information:",
+          "description": "If you buy something from us you will provide additional personal and payment information that is required to process the transaction and your payment, such as your name, credit card information, and contact information."
+        },
+        {
+          "title": "Content Information:",
+          "description": "Depending on the Services you use, you may also provide us with information about you in draft and published content."
+        }
+      ],
+      "ppData4": [
+        {
+          "title": "Log Information:",
+          "description": "Like most online service providers, we collect information that web browsers, mobile devices, and servers typically make available, such as the browser type, IP address, unique device identifiers, language preference, referring site, the date and time of access, operating system, and mobile network information. We collect log information when you use our Services for example, when you create or make changes to your website on WordPress.com. Usage Information: We collect information about your usage of our Services."
+        },
+        {
+          "title": "Usage Information:",
+          "description": "We may determine the approximate location of your device from your IP address. We collect and use this information to, for example, calculate how many people visit our Services from certain geographic regions. We may also collect information about your precise location via our mobile apps (when, for example, you post a photograph with location information) if you allow us to do so through your mobile device operating system’s permissions."
+        },
+        {
+          "title": "Stored Information:",
+          "description": "If you store your health records on our platform, you provide your health, demographic and historical information relating to your health."
+        },
+        {
+          "title": "Interactions with Other Users’ Sites:",
+          "description": "We collect some information about your interactions with other users’ sites while you are logged in to your account with us, such as your “Likes” on social media. As another example, for Intense Debate users, we collect information about the comments you make while logged in to your account, and use that information to, for example, tally up statistics about your comments (check them out in your dashboard!) and provide the information about your comments in your Intense Debate public profile."
+        }
+      ],
+      "ppData5": [
+        {
+          "title": "To provide our Services for example, to show you your health history, book doctor appointments, etc."
+        },
+        {
+          "title": "To further develop and improve our Services–for example by adding new features that we think our users will enjoy or help them to use our services more efficiently."
+        },
+        {
+          "title": "To monitor and analyse trends and better understand how users interact with our Services, which helps us improve our Services and make them easier to use."
+        },
+        {
+          "title": "To monitor and prevent any problems with our Services, protect the security of our Services, detect and prevent fraudulent transactions and other illegal activities, fight spam, and protect the rights and property of YoloHealth and others, which may result in us declining a transaction or the use of our Services."
+        },
+        {
+          "title": "To communicate with you, for example through an email, about offers and promotions offered by YoloHealth and others we think will be of interest to you, solicit your feedback, or keep you up to date on YoloHealth and our products."
+        },
+        {
+          "title": "To personalize your experience using our Services, provide content recommendations, target our marketing messages to groups of our users (for example, those who have a particular plan with us or have been our user for a certain length of time."
+        }
+      ],
+      "ppData6": [
+        {
+          "title": "Subsidiaries, Employees, and Independent Contractors:",
+          "description": "We may disclose information about you to our subsidiaries, our employees, and individuals who are our independent contractors that need to know the information in order to help us provide our Services or to process the information on our behalf. We require our subsidiaries, employees, and independent contractors to follow this Privacy Policy for personal information that we share with them."
+        },
+        {
+          "title": "Third Party Vendors:",
+          "description": "We may share information about you with third party vendors who need to know information about you in order to provide their services to us, or to provide their services to you or your site. This group includes vendors that help us provide our Services to you (like payment providers that process your credit and debit card information, fraud prevention services that allow us to analyse fraudulent payment transactions, postal and email delivery services that help us stay in touch with you, customer chat and email support services that help us communicate with you, registrars, registries, those that help us understand and enhance our Services (like analytics providers), and companies that make products available on our websites (such as the extensions on WooCommerce.com), who may need information about you in order to, for example, provide technical or other support services to you. We require vendors to agree to privacy commitments in order to share information with them."
+        },
+        {
+          "title": "Legal Requests:",
+          "description": "We may disclose information about you in response to a subpoena, court order, or other governmental request."
+        },
+        {
+          "title": "To Protect Rights, Property, and Others:",
+          "description": "We may disclose information about you when we believe in good faith that disclosure is reasonably necessary to protect the property or rights of YoloHealth, third parties, or the public at large."
+        },
+        {
+          "title": "Business Transfers:",
+          "description": "In connection with any merger, sale of company assets, or acquisition of all or a portion of our business by another company, or in the unlikely event that YoloHealth goes out of business or enters bankruptcy, user information would likely be one of the assets that is transferred or acquired by a third party. If any of these events were to happen, this Privacy Policy would continue to apply to your information and the party receiving your information may continue to use your information, but only consistent with this Privacy Policy."
+        },
+        {
+          "title": "With Your Consent:",
+          "description": "We may share and disclose information with your consent or at your direction. For example, we may share your information with third parties with which you authorize us to do so, such as the social media services that you connect to your site."
+        },
+        {
+          "title": "Aggregated or De-Identified Information:",
+          "description": "We may share information that has been aggregated or reasonably de-identified, so that the information could not reasonably be used to identify you. For instance, we may publish aggregate statistics about the use of our Services, disease history and current medical conditions."
+        },
+        {
+          "title": "Published Support Requests:",
+          "description": "And if you send us a request (for example, via a support email or one of our feedback mechanisms), we reserve the right to publish that request in order to help us clarify or respond to your request or to help us support other users."
+        }
+      ]
+    },
+    "termsAndConditionsData": {
+      "tncData1": [
+        {
+          "title": "Republish material from this website (including republication on another website."
+        },
+        {"title": "Sell, rent or sub-license material from the website."},
+        {"title": "Show any material from the website in public."},
+        {
+          "title": "Reproduce, duplicate, copy or otherwise exploit material on this website for a commercial purpose."
+        },
+        {"title": "Edit or otherwise modify any material on the website."},
+        {
+          "title": "Redistribute material from this website [except for content specifically and expressly made available for redistribution]."
+        }
+      ],
+      "tncData2": [
+        {
+          "title": "To the extent that the website is provided free-of-charge, for any direct loss."
+        },
+        {"title": "For any indirect, special or consequential loss; or"},
+        {
+          "title": "For any business losses, loss of revenue, income, profits or anticipated savings, loss of contracts or business relationships, loss of reputation or goodwill, or loss or corruption of information or data"
+        }
+      ],
+      "header_title": "Terms and Conditions",
+      "title": "Use of YoloHealth website and platform.",
+      "desc": "Please read and accept these terms and conditions carefully to use the website and registering on YoloHealth platform. If you disagree with these terms and conditions or any part of these terms and conditions, you must not use this website. This website uses cookies. By using this website and agreeing to these terms and conditions, you consent to our use of cookies in accordance with the terms of privacy policy.",
+
+      "title2": "License to use website and platform.",
+      "desc2": "Unless otherwise stated, YoloHealth and/or its licensors own the intellectual property rights in the website and material on the website. Subject to the license below, all these intellectual property rights are reserved. You may view, download for caching purposes only, and print pages from the website for your own personal use, subject to the restrictions set out below and elsewhere in these terms and conditions.",
+
+      "youMustNot": "You must not:",
+
+      "title3": "Your privacy is critically important to us. At YoloHealth, we have a few fundamental principles:",
+
+      "acceptableUseTitle": "Acceptable use",
+      "acceptableUse1": "You must not use Yolo platform or website in any way that causes, or may cause, damage to the website or impairment of the availability or accessibility of the website; or in any way which is unlawful, illegal, fraudulent or harmful, or in connection with any unlawful, illegal, fraudulent or harmful purpose or activity.",
+      "acceptableUse2": "You must not use this website to copy, store, host, transmit, send, use, publish or distribute any material which consists of (or is linked to) any spyware, computer virus, Trojan horse, worm, keystroke logger, rootkit or other malicious computer software.",
+      "acceptableUse3": "You must not conduct any systematic or automated data collection activities (including without limitation scraping, data mining, data extraction and data harvesting) on or in relation to this website without YoloHealth express written consent.",
+
+      "restrictedAccessTitle": "Restricted access",
+      "restrictedAccess1": "Access to certain areas of this website is restricted. YoloHealth reserves the right to restrict access to [other] areas of this website, or indeed this entire website, at YoloHealth discretion.",
+      "restrictedAccess2": "If YoloHealth provides you with a user ID and password to enable you to access restricted areas of this website or other content or services, you must ensure that the user ID and password are kept confidential.",
+      "restrictedAccess3": "YoloHealth may disable your user ID and password in YoloHealth sole discretion without notice or explanation.",
+
+      "userContentTitle": "User content",
+      "userContent1": "In these terms and conditions, “your user content” means material (including without limitation text, images, audio material, video material and audio-visual material) that you submit to this website, for whatever purpose.",
+      "userContent2": "You grant to YoloHealth a worldwide, irrevocable, non-exclusive, royalty-free license to use, reproduce, adapt, publish, translate and distribute your user content in any existing or future media. You also grant to YoloHealth the right to sub-license these rights, and the right to bring an action for infringement of these rights.",
+      "userContent3": "Your user content must not be illegal or unlawful, must not infringe any third party's legal rights, and must not be capable of giving rise to legal action whether against you or YoloHealth or a third party in each case under any applicable law.",
+      "userContent4": "You must not submit any user content to the website that is or has ever been the subject of any threatened or actual legal proceedings or other similar complaint.",
+      "userContent5": "YoloHealth reserves the right to edit or remove any material submitted to this website, or stored on YoloHealth servers, or hosted or published upon this website.",
+
+      "noWarrantiesTitle": "No warranties",
+      "noWarranties1": "This website is provided “as is” without any representations or warranties, express or implied. YoloHealth makes no representations or warranties in relation to this website or the information and materials provided on this website.",
+      "noWarranties2": "Without prejudice to the generality of the foregoing paragraph, YoloHealth does not warrant that:",
+      "noWarrantiesBullet": "This website will be constantly available, or available at all; or",
+      "noWarranties3": "Nothing on this website constitutes, or is meant to constitute, advice of any kind.",
+
+      "liabilityTitle": "Limitations of liability",
+      "liabilityIntro": "YoloHealth will not be liable to you (whether under the law of contact, the law of torts or otherwise) in relation to the contents of, or use of, or otherwise in connection with, this website:",
+      "liabilityOutro": "These limitations of liability apply even if YoloHealth has been expressly advised of the potential loss.",
+
+      "exceptionsTitle": "Exceptions",
+      "exceptionsDesc": "Nothing in this website disclaimer will exclude or limit any warranty implied by law that it would be unlawful to exclude or limit; and nothing in this website disclaimer will exclude or limit YoloHealth liability in respect of any:",
+
+      "reasonablenessTitle": "Reasonableness",
+      "reasonableness1": "By using this website, you agree that the exclusions and limitations of liability set out in this website disclaimer are reasonable.",
+      "reasonableness2": "If you do not think they are reasonable, you must not use this website.",
+
+      "unenforceableTitle": "Unenforceable provisions",
+      "unenforceableDesc": "If any provision of this website disclaimer is, or is found to be, unenforceable under applicable law, that will not affect the enforceability of the other provisions of this website disclaimer.",
+
+      "indemnityTitle": "Indemnity",
+      "indemnityDesc": "You hereby indemnify YoloHealth and undertake to keep YoloHealth indemnified against any losses, damages, costs, liabilities and expenses (including without limitation legal expenses and any amounts paid by YoloHealth to a third party in settlement of a claim or dispute on the advice of YoloHealth legal advisers) incurred or suffered by YoloHealth arising out of any breach by you of any provision of these terms and conditions, or arising out of any claim that you have breached any provision of these terms and conditions.",
+
+      "breachTitle": "Breaches of these terms and conditions",
+      "breachDesc": "Without prejudice to HealthATM India (P) Ltd‘s other rights under these terms and conditions, if you breach these terms and conditions in any way, YoloHealth may take such action as YoloHealth deems appropriate to deal with the breach, including suspending your access to the website, prohibiting you from accessing the website, blocking computers using your IP address from accessing the website, contacting your internet service provider to request that they block your access to the website and/or bringing court proceedings against you."
+    },
+    "about_us": {
+      "header_title": "About Us",
+      "description": "We are changing the digital health landscape to augment primary, preventive and predictive healthcare services by bringing Open API Interoperable framework based technology driven products and services.",
+      "our_products": {
+        "title": "Our Products",
+        "products_data": [
+          {
+            "title": "Advance Health ATM",
+            "description": "69+ Test Parameters. Available in Standing Model in Metal & FRP body. Customizable to expand test range to 100+ tests."
+          },
+          {
+            "title": "Health Bag",
+            "description": "34 Test Parameters. Available in Easy to Carry Bag Model. Convenient for remote, geographically difficult terrains, and home care."
+          },
+          {
+            "title": "Mobile Medical Unit",
+            "description": "YoloHealth Mobile Medical Unit, is a Mobile Health Clinic designed to provide essential medical care to underserved or remote populations."
+          },
+          {
+            "title": "Wall Mount Model",
+            "description": "34 Test Parameters. Available in Standing & Wall Mount Models."
+          }
+        ]
+      }
+    },
+    "contact_us": {
+      "header_title": "Contact Us",
+     "contact_data":{
+      "customer_service":"Customer Service",
+      "whatsapp":"WhatsApp",
+      "email":"Email",
+      "website":"Website",
+      "twitter":"Twitter",
+      "facebook":"Facebook",
+      "instagram":"Instagram",
+      "linkedin":"LinkedIn"
+     }
+  },
+  "health_interest":{
+      "header_title":"Health Interests",
+      "place_holder":"Search for Health Interests",
+      "skip": "Skip",
+      "no_data_found": "No Health Interests Found"
+    }
+}
+}

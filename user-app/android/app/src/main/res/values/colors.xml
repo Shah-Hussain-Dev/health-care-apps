@@ -1,0 +1,5 @@
+<resources>
+    <color name="splashscreen_bg">#ffffff</color>
+    <color name="app_bg">#424242</color>
+    <color name="status_bar">#ffffff</color> 
+</resources>
